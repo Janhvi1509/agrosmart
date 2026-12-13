@@ -408,16 +408,7 @@ const pageNames = {
     }
 };
 
-function changeLanguage(language) {
-    currentLanguage = language;
 
-    const activePage = document.querySelector(".page.active");
-
-    if (activePage) {
-        document.getElementById("pageTitle").textContent =
-            pageNames[currentLanguage][activePage.id];
-    }
-}
 function showPage(id,button){
 document.querySelectorAll(".page").forEach(x=>x.classList.remove("active"));
 document.getElementById(id).classList.add("active");
