@@ -742,7 +742,24 @@ document.getElementById("reportResult").innerHTML=report;
 
 result.scrollIntoView({behavior:"smooth",block:"start"});
 }
+function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        includedLanguages: 'en,kn,hi,te,ta,ml,mr',
+        autoDisplay: false
+    }, 'google_translate_element');
+}
 
+function changeLanguage(language) {
+    const combo = document.querySelector('.goog-te-combo');
+
+    if (combo) {
+        combo.value = language;
+        combo.dispatchEvent(new Event('change'));
+    } else {
+        alert('Translation is loading. Please try again.');
+    }
+}
 </script>
 </body>
 </html>
